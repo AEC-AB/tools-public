@@ -76,13 +76,7 @@
 <p><strong>Innan du uppdaterar</strong></p>
 <ul>
 <li><strong>Coordination</strong>, Revit-verktyget som placerar och uppdaterar element utifrån en annan disciplins modell, sparar sina inställningar i ett nytt format första gången 26.12 öppnar en modell. Kollegor som har kvar 26.11 kan öppna modellen men får en uppmaning att uppdatera. Uppdatera hela gruppen samtidigt.</li>
-</ul>
-<!-- CONDITIONAL #1737 start -->
-<ul>
 <li><strong>Modellgrupper från misslyckade Coordination-synkningar</strong> i 26.10 och 26.11 ligger kvar i modellen efter uppdateringen. Ta bort dem för hand.</li>
-</ul>
-<!-- CONDITIONAL #1737 end -->
-<ul>
 <li><strong>Spaces</strong>-inställningar med reservparametrar för rum (room fallback) öppnas med en varning i 26.11. Spaces är Revit-appen som skapar MEP-utrymmen från rummen i en länkad modell. Uppdatera alla som synkar samma modell.</li>
 <li><strong>Tal med punkt</strong> i villkor läses alltid som decimaltal. <code dir="auto">1.500</code> betyder nu 1,5, så skriv <code dir="auto">1500</code> för ettusenfemhundra.</li>
 <li><strong>Excel-loopar utan rubriker</strong> med området skrivet med gemener, till exempel <code dir="auto">a2:c10</code>, gav fel kolumnnamn, som <code dir="auto">AG</code> för kolumn A. Ändra de uppgifter som använder namnen till rätt bokstav, till exempel <code dir="auto">Loop.A</code>. Data som börjar under rad 1 ger nu alla sina rader, så en körning kan omfatta fler objekt än förut.</li>
@@ -218,6 +212,7 @@
 <li><strong>Get extension project metadata</strong> och <strong>Run extension project</strong> fungerar i projekt som delar paketreferenser via <code dir="auto">Directory.Build.props</code>.</li>
 <li><strong>Sökvägsfält</strong> i uppgiftsredigerare håller en lång sökväg på en rad och rullar i sidled. Förut visade en lång sökväg i ett Solibri Autorun-steg ett tecken per rad. Sökvägsfälten för Solibri får heller inte längre en röd ram när sökvägen är tom eller fel. Meddelandet under fältet finns kvar.</li>
 <li><strong>En långsam första start efter en uppdatering</strong> ger inte längre fel 503. Om den lokala tjänsten inte startar alls säger Assistant det direkt.</li>
+<li><strong>Dialogrutan Spara ändringar</strong> ligger kvar om du stänger Assistant igen medan den väntar på ditt svar. Förut kunde fönstret förbli nedtonat och inte reagera på klick.</li>
 </ul>
 <p><strong>Revit</strong></p>
 <ul>
@@ -226,12 +221,8 @@
 <li><strong>Kategoriväljaren</strong> i Select by filter, Delete by filter, Checker och Coordination visar inte längre underkategorier, som aldrig filtrerade något. Ett filter vars kategorier inte finns i modellen matchar nu ingenting. Förut matchade det element i alla kategorier.</li>
 <li><strong>Agent-chatten</strong> vet vilket Revit-dokument som är aktivt så snart den startar.</li>
 <li><strong>Cancel i Run checks</strong> i Checker stoppar körningen och visar ”Cancelled.” Förut öppnades en feldialog.</li>
-</ul>
-<!-- CONDITIONAL #1737 start -->
-<ul>
 <li><strong>Modellgrupper som Coordination placerar</strong> vrids åter efter referenselementet. Sedan 26.10 behöll de grupptypens riktning, synkningen visade ”Failed to create element” för varje grupp och varje synkning lade till en ny uppsättning grupper. En misslyckad synkning lämnar inte längre extra grupper i modellen.</li>
 </ul>
-<!-- CONDITIONAL #1737 end -->
 <p><strong>Agenten</strong></p>
 <ul>
 <li><strong>Den öppna chatten</strong> ansluter igen av sig själv när Assistant startats om i bakgrunden, så att du kan fortsätta i samma flik eller panel.</li>

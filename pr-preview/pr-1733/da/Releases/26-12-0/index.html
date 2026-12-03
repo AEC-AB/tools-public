@@ -76,13 +76,7 @@
 <p><strong>Før du opdaterer</strong></p>
 <ul>
 <li><strong>Coordination</strong>, Revit-værktøjet der placerer og opdaterer elementer ud fra en anden faggruppes model, gemmer sine indstillinger i et nyt format første gang 26.12 åbner en model. Kolleger der stadig har 26.11, kan åbne modellen, men får besked om at opdatere. Opdater hele gruppen på én gang.</li>
-</ul>
-<!-- CONDITIONAL #1737 start -->
-<ul>
 <li><strong>Modelgrupper fra mislykkede Coordination-synkroniseringer</strong> i 26.10 og 26.11 bliver liggende i modellen efter opdateringen. Slet dem manuelt.</li>
-</ul>
-<!-- CONDITIONAL #1737 end -->
-<ul>
 <li><strong>Spaces</strong>-indstillinger med reserveparametre for rum (room fallback) åbnes med en advarsel i 26.11. Spaces er Revit-appen, der laver MEP-rum ud fra rummene i en linket model. Opdater alle, der synkroniserer den samme model.</li>
 <li><strong>Tal med punktum</strong> i betingelser læses altid som decimaltal. <code dir="auto">1.500</code> betyder nu 1,5, så skriv <code dir="auto">1500</code> for et tusind fem hundrede.</li>
 <li><strong>Excel-løkker uden overskrifter</strong>, hvor området var skrevet med små bogstaver, for eksempel <code dir="auto">a2:c10</code>, gav forkerte kolonnenavne, som <code dir="auto">AG</code> for kolonne A. Ret de opgaver, der bruger navnene, til det rigtige bogstav, for eksempel <code dir="auto">Loop.A</code>. Data, der begynder under række 1, giver nu alle deres rækker, så en kørsel kan omfatte flere elementer end før.</li>
@@ -218,6 +212,7 @@
 <li><strong>Get extension project metadata</strong> og <strong>Run extension project</strong> virker i projekter, der deler pakkereferencer via <code dir="auto">Directory.Build.props</code>.</li>
 <li><strong>Stifelter</strong> i opgaveeditorer holder en lang sti på én linje og ruller sidelæns. Før viste en lang sti i et Solibri Autorun-trin ét tegn pr. linje. Stifelterne for Solibri får heller ikke længere en rød ramme, når stien er tom eller forkert. Beskeden under feltet bliver stående.</li>
 <li><strong>En langsom første opstart efter en opdatering</strong> giver ikke længere fejl 503. Hvis den lokale tjeneste slet ikke starter, siger Assistant det med det samme.</li>
+<li><strong>Dialogen Gem ændringer</strong> bliver stående, hvis du lukker Assistant igen, mens den venter på dit svar. Før kunne vinduet blive ved med at være nedtonet og ikke reagere på klik.</li>
 </ul>
 <p><strong>Revit</strong></p>
 <ul>
@@ -226,12 +221,8 @@
 <li><strong>Kategorivælgeren</strong> i Select by filter, Delete by filter, Checker og Coordination viser ikke længere underkategorier, som aldrig filtrerede noget. Et filter, hvis kategorier ikke findes i modellen, rammer nu ingenting. Før ramte det elementer i alle kategorier.</li>
 <li><strong>Agent-chatten</strong> kender det aktive Revit-dokument, så snart den starter.</li>
 <li><strong>Cancel i Run checks</strong> i Checker stopper kørslen og viser »Cancelled.« Før kom der en fejldialog frem.</li>
-</ul>
-<!-- CONDITIONAL #1737 start -->
-<ul>
 <li><strong>Modelgrupper, som Coordination placerer</strong>, drejes igen efter referenceelementet. Siden 26.10 har de beholdt gruppetypens retning, synkroniseringen viste »Failed to create element« for hver gruppe, og hver synkronisering tilføjede et nyt sæt grupper. En mislykket synkronisering efterlader ikke længere ekstra grupper i modellen.</li>
 </ul>
-<!-- CONDITIONAL #1737 end -->
 <p><strong>Agenten</strong></p>
 <ul>
 <li><strong>Den åbne chat</strong> genopretter selv forbindelsen, når Assistant er genstartet i baggrunden, så du kan fortsætte i samme fane eller panel.</li>
