@@ -76,6 +76,13 @@
 <p><strong>Innan du uppdaterar</strong></p>
 <ul>
 <li><strong>Coordination</strong>, Revit-verktyget som placerar och uppdaterar element utifrån en annan disciplins modell, sparar sina inställningar i ett nytt format första gången 26.12 öppnar en modell. Kollegor som har kvar 26.11 kan öppna modellen men får en uppmaning att uppdatera. Uppdatera hela gruppen samtidigt.</li>
+</ul>
+<!-- CONDITIONAL #1737 start -->
+<ul>
+<li><strong>Modellgrupper från misslyckade Coordination-synkningar</strong> i 26.10 och 26.11 ligger kvar i modellen efter uppdateringen. Ta bort dem för hand.</li>
+</ul>
+<!-- CONDITIONAL #1737 end -->
+<ul>
 <li><strong>Spaces</strong>-inställningar med reservparametrar för rum (room fallback) öppnas med en varning i 26.11. Spaces är Revit-appen som skapar MEP-utrymmen från rummen i en länkad modell. Uppdatera alla som synkar samma modell.</li>
 <li><strong>Tal med punkt</strong> i villkor läses alltid som decimaltal. <code dir="auto">1.500</code> betyder nu 1,5, så skriv <code dir="auto">1500</code> för ettusenfemhundra.</li>
 <li><strong>Excel-loopar utan rubriker</strong> med området skrivet med gemener, till exempel <code dir="auto">a2:c10</code>, gav fel kolumnnamn, som <code dir="auto">AG</code> för kolumn A. Ändra de uppgifter som använder namnen till rätt bokstav, till exempel <code dir="auto">Loop.A</code>. Data som börjar under rad 1 ger nu alla sina rader, så en körning kan omfatta fler objekt än förut.</li>
@@ -220,6 +227,11 @@
 <li><strong>Agent-chatten</strong> vet vilket Revit-dokument som är aktivt så snart den startar.</li>
 <li><strong>Cancel i Run checks</strong> i Checker stoppar körningen och visar ”Cancelled.” Förut öppnades en feldialog.</li>
 </ul>
+<!-- CONDITIONAL #1737 start -->
+<ul>
+<li><strong>Modellgrupper som Coordination placerar</strong> vrids åter efter referenselementet. Sedan 26.10 behöll de grupptypens riktning, synkningen visade ”Failed to create element” för varje grupp och varje synkning lade till en ny uppsättning grupper. En misslyckad synkning lämnar inte längre extra grupper i modellen.</li>
+</ul>
+<!-- CONDITIONAL #1737 end -->
 <p><strong>Agenten</strong></p>
 <ul>
 <li><strong>Den öppna chatten</strong> ansluter igen av sig själv när Assistant startats om i bakgrunden, så att du kan fortsätta i samma flik eller panel.</li>

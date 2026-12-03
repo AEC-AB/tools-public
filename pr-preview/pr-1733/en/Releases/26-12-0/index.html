@@ -76,6 +76,13 @@
 <p><strong>Before you update</strong></p>
 <ul>
 <li><strong>Coordination</strong>, the Revit tool that places and updates elements from another discipline’s model, saves its setup in a new format the first time 26.12 opens a model. Colleagues still on 26.11 can open those models but see a notice to update. Update the whole team at the same time.</li>
+</ul>
+<!-- CONDITIONAL #1737 start -->
+<ul>
+<li><strong>Model groups left by failed Coordination syncs</strong> in 26.10 and 26.11 stay in the model after the update. Delete them by hand.</li>
+</ul>
+<!-- CONDITIONAL #1737 end -->
+<ul>
 <li><strong>Spaces</strong> setups that use a room fallback open in 26.11 with a warning. Spaces is the Revit app that makes MEP spaces from the rooms in a linked model. Update everyone who syncs the same model.</li>
 <li><strong>Numbers with a point</strong> in conditions are always read as decimals. <code dir="auto">1.500</code> now means 1.5, so write <code dir="auto">1500</code> for fifteen hundred.</li>
 <li><strong>Excel loops without headers</strong> whose range was written in lowercase, such as <code dir="auto">a2:c10</code>, used wrong column names, such as <code dir="auto">AG</code> for column A. Change the tasks that use those names to the real letter, such as <code dir="auto">Loop.A</code>. Excel data that starts below row 1 now gives all its rows, so a run can do more items than before.</li>
@@ -220,6 +227,11 @@
 <li><strong>The Agent chat</strong> knows the active Revit document as soon as it starts.</li>
 <li><strong>Cancel in Run checks</strong> in the Checker stops the run and shows “Cancelled.” Before, it opened an error dialog.</li>
 </ul>
+<!-- CONDITIONAL #1737 start -->
+<ul>
+<li><strong>Model groups placed by Coordination</strong> turn to match their reference element again. Since 26.10 they kept the direction of the group type, the sync showed “Failed to create element” for each group, and every sync added another full set. A failed sync no longer leaves extra groups in the model.</li>
+</ul>
+<!-- CONDITIONAL #1737 end -->
 <p><strong>The Agent</strong></p>
 <ul>
 <li><strong>The open chat</strong> reconnects by itself after the Assistant restarts in the background, so you can go on in the same tab or pane.</li>
