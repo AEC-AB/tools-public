@@ -81,13 +81,7 @@
 <li><strong>Excel-løkker uten overskrifter</strong> der området var skrevet med små bokstaver, for eksempel <code dir="auto">a2:c10</code>, ga feil kolonnenavn, som <code dir="auto">AG</code> for kolonne A. Endre oppgavene som bruker navnene, til riktig bokstav, for eksempel <code dir="auto">Loop.A</code>. Data som starter under rad 1, gir nå alle radene sine, så en kjøring kan omfatte flere elementer enn før.</li>
 <li><strong>Autodesk Forma-løkker</strong> som du lager eller endrer, bruker nye søkemønstre. Mønsteret må passe til hele navnet, og <code dir="auto">.</code> betyr et punktum. Skriv <code dir="auto">*model*</code> for å finne «model» hvor som helst i navnet, og ta med filendelsen, som i <code dir="auto">Sample model 0?.rvt</code>. Lagrede løkker finner de samme filene som før.</li>
 <li><strong>Revits sikkerhetsspørsmål for tillegg</strong>, som spør om et ukjent tillegg skal lastes, besvares nå av Assistant med Load Once når en oppgave starter Revit og lukker popup-vinduene automatisk. Load Once laster tillegget bare for den økten, mens Always Load stoler på utgiveren også i senere økter. Står Always Load i de lagrede popup-innstillingene til en oppgave, bytt til Load Once.</li>
-</ul>
-<!-- CONDITIONAL #1727 start -->
-<ul>
 <li><strong>Lagrede kategorifiltre med underkategorier</strong> filtrerer nå på hovedkategorien. Et filter med bare Doors &gt; Glass gir nå alle dører. Før ga det elementer i alle kategorier.</li>
-</ul>
-<!-- CONDITIONAL #1727 end -->
-<ul>
 <li><strong>Python-oppgaver som bruker Rpw</strong>, et Python-bibliotek for Revits API, krever IronPython-motoren. I Python-prosjekter laget med 26.11 legger du til <code dir="auto">/CLI</code> etter <code dir="auto">/apps/Assistant</code> i <code dir="auto">.vscode/settings.json</code>.</li>
 <li><strong>Gamle versjoner av Assistant</strong> som Assistant Installer ikke kunne installere, er fjernet fra versjonslisten. Har du valgt en av dem på fanen App versions, velg en nyere.</li>
 <li><strong>Stille installasjoner</strong> med <code dir="auto">/qb</code> eller <code dir="auto">/passive</code> åpner ikke lenger Assistant Installer etterpå. Den åpnes ved neste pålogging.</li>
@@ -223,13 +217,7 @@
 <ul>
 <li><strong>Parametervariasjoner i Value Copy</strong> hopper over kategorier de ikke støtter, før elementer leses.</li>
 <li><strong>Assistant-snarveier på Revit-båndet</strong> stopper ikke lenger med «Failed to enqueue action command» før handlingen kjører.</li>
-</ul>
-<!-- CONDITIONAL #1727 start -->
-<ul>
 <li><strong>Kategorivelgeren</strong> i Select by filter, Delete by filter, Checker og Coordination viser ikke lenger underkategorier, som aldri filtrerte noe. Et filter der kategoriene ikke finnes i modellen, treffer nå ingenting. Før traff det elementer i alle kategorier.</li>
-</ul>
-<!-- CONDITIONAL #1727 end -->
-<ul>
 <li><strong>Agent-chatten</strong> vet hvilket Revit-dokument som er aktivt, med en gang den starter.</li>
 </ul>
 <p><strong>Agenten</strong></p>
@@ -242,12 +230,8 @@
 <li><strong>En installasjon mens Assistant kjører</strong> ber deg lukke programmet, eller avbryter og beholder den gamle versjonen. Før kunne Assistant bli halvveis avinstallert.</li>
 <li><strong>Oppdatering av Assistant Installer før Assistant</strong> hindrer ikke lenger Assistant 26.11 i å starte.</li>
 <li><strong>Tillegget for Tekla Structures</strong> installeres i alle Tekla-versjoner som støttes, fordi Assistant Installer nå kjører med de vanlige rettighetene dine etter en installasjon.</li>
-</ul>
-<!-- CONDITIONAL #1730 start -->
-<ul>
 <li><strong>Smart App Control</strong>, en sikkerhetsinnstilling i Windows 11, blokkerer ikke lenger Assistant. Installasjonsfilen og alle programfilene er nå signert, så du kan installere og kjøre Assistant med Smart App Control slått på.</li>
 </ul>
-<!-- CONDITIONAL #1730 end -->
 <div class="sl-heading-wrapper level-h2"><h2 id="greit-å-vite">Greit å vite</h2><a class="sl-anchor-link" href="#greit-å-vite"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Greit å vite”</span></a></div>
 <ul>
 <li><strong>Lisensfiler og extensions</strong> som en administrator legger ved siden av installasjonsfilen, installeres når alle brukerne på datamaskinen har 26.12 eller nyere. Inntil da blir de liggende i <code dir="auto">%ProgramData%\Assistant</code> etter en avinstallering.</li>

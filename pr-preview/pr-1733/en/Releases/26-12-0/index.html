@@ -81,13 +81,7 @@
 <li><strong>Excel loops without headers</strong> whose range was written in lowercase, such as <code dir="auto">a2:c10</code>, used wrong column names, such as <code dir="auto">AG</code> for column A. Change the tasks that use those names to the real letter, such as <code dir="auto">Loop.A</code>. Excel data that starts below row 1 now gives all its rows, so a run can do more items than before.</li>
 <li><strong>Autodesk Forma loops</strong> that you create or change use new search patterns. The pattern must match the whole name and <code dir="auto">.</code> means a dot, so write <code dir="auto">*model*</code> to find “model” anywhere, and include the extension, as in <code dir="auto">Sample model 0?.rvt</code>. Saved loops find the same files as before.</li>
 <li><strong>Revit’s add-in security prompt</strong>, which asks whether to load an add-in Revit does not know, is now answered by the Assistant with Load Once when a task starts Revit and closes its popups automatically. Load Once loads the add-in for that session only, while Always Load trusts its publisher in later sessions too. If a task’s saved popup settings list Always Load, change them to Load Once.</li>
-</ul>
-<!-- CONDITIONAL #1727 start -->
-<ul>
 <li><strong>Saved category filters with subcategories</strong> now filter on the parent category. A filter with only Doors &gt; Glass now gives all doors. Before, it gave elements of every category.</li>
-</ul>
-<!-- CONDITIONAL #1727 end -->
-<ul>
 <li><strong>Python tasks that use Rpw</strong>, a Python library for the Revit API, need the IronPython engine. In Python projects created with 26.11, add <code dir="auto">/CLI</code> after <code dir="auto">/apps/Assistant</code> in <code dir="auto">.vscode/settings.json</code>.</li>
 <li><strong>Old Assistant versions</strong> that the Assistant Installer could not install are no longer in its version list. If you chose one of them on the App versions tab, choose a newer version.</li>
 <li><strong>Silent installs</strong> with <code dir="auto">/qb</code> or <code dir="auto">/passive</code> no longer open the Assistant Installer at the end. It opens at the next sign-in.</li>
@@ -223,13 +217,7 @@
 <ul>
 <li><strong>Value Copy parameter variations</strong> skip categories they do not support before reading elements.</li>
 <li><strong>Assistant shortcuts on the Revit ribbon</strong> no longer stop with “Failed to enqueue action command” before the action runs.</li>
-</ul>
-<!-- CONDITIONAL #1727 start -->
-<ul>
 <li><strong>The category picker</strong> in Select by filter, Delete by filter, Checker and Coordination no longer lists subcategories, which never filtered anything. A filter whose categories cannot be found in the model now matches nothing. Before, it matched elements of every category.</li>
-</ul>
-<!-- CONDITIONAL #1727 end -->
-<ul>
 <li><strong>The Agent chat</strong> knows the active Revit document as soon as it starts.</li>
 </ul>
 <p><strong>The Agent</strong></p>
@@ -242,12 +230,8 @@
 <li><strong>An install while the Assistant is running</strong> asks you to close it, or stops and keeps the old version. Before, it could leave a half-removed Assistant.</li>
 <li><strong>Updating the Assistant Installer before the Assistant</strong> no longer stops a 26.11 Assistant from starting.</li>
 <li><strong>The Tekla Structures add-in</strong> installs in every Tekla version it supports, because the Assistant Installer now runs with your normal rights after an install.</li>
-</ul>
-<!-- CONDITIONAL #1730 start -->
-<ul>
 <li><strong>Smart App Control</strong>, a security setting in Windows 11, no longer blocks the Assistant. The installer and all program files are now signed, so you can install and run the Assistant with Smart App Control on.</li>
 </ul>
-<!-- CONDITIONAL #1730 end -->
 <div class="sl-heading-wrapper level-h2"><h2 id="good-to-know">Good to know</h2><a class="sl-anchor-link" href="#good-to-know"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Good to know”</span></a></div>
 <ul>
 <li><strong>Licence files and extensions</strong> that an administrator puts beside the installer are installed once every user on the computer has 26.12 or later. Until then, uninstalling leaves them in <code dir="auto">%ProgramData%\Assistant</code>.</li>
