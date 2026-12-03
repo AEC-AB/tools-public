@@ -184,6 +184,7 @@
 <li><strong>Troubleshooting.</strong> You can ask the Agent why something failed in the Assistant, Revit, AutoCAD, Navisworks or Tekla Structures, and it reads the logs to find out. It asks you each time before it reads a log that may hold private data.</li>
 <li><strong>C# scripts</strong> that fail to compile give the Agent the API details it needs to fix them. Before a script runs, the Agent checks that it still targets the same program and document.</li>
 <li><strong>Start-up logs</strong> for Revit and Navisworks are in <code dir="auto">%LOCALAPPDATA%\Assistant\log</code>, next to the other Assistant logs. If the Agent pane fails to load, it names the file.</li>
+<li><strong>Waiting scripts.</strong> A script from the Agent waits while Revit, AutoCAD, Navisworks or Tekla Structures has a dialog open or is busy. The line above the chat input now says what it waits for, such as “Waiting for Revit · 0:12” and the name of the open dialog. Stop takes back a script that has not started, so it no longer runs after the dialog closes.</li>
 </ul>
 <p><strong>Installing</strong></p>
 <ul>
@@ -198,6 +199,7 @@
 <li><strong>Extension details</strong> list supported host versions newest first.</li>
 <li><strong>Python tasks</strong> use the modules of the selected engine.</li>
 <li><strong>The publish wizard</strong> loads contributor details and Git defaults, and shows what to do when the AI or Git fails.</li>
+<li><strong>Online browser providers</strong> can keep one connection for the whole picker by implementing <code dir="auto">IOnlineBrowserSession</code>.</li>
 </ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="fixed">Fixed</h2><a class="sl-anchor-link" href="#fixed"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Fixed”</span></a></div>
 <p><strong>Assistant</strong></p>
@@ -207,18 +209,16 @@
 <li><strong>The trial banner</strong> goes away once your organization has a licence, and no longer calls an expired trial active.</li>
 <li><strong>Credits left</strong> shows the right percentage after a usage reset.</li>
 <li><strong>Get extension project metadata</strong> and <strong>Run extension project</strong> work on projects that share package references through <code dir="auto">Directory.Build.props</code>.</li>
-</ul>
-<!-- CONDITIONAL #1736 start -->
-<ul>
 <li><strong>Path fields</strong> in task editors keep a long path on one line and scroll sideways. Before, a long path in a Solibri Autorun step showed one character per line. Solibri path fields also no longer get a red border when the path is empty or wrong. The message under the field stays.</li>
+<li><strong>A slow first start after an update</strong> no longer fails with a 503 error. If the local service does not start at all, the Assistant says so at once.</li>
 </ul>
-<!-- CONDITIONAL #1736 end -->
 <p><strong>Revit</strong></p>
 <ul>
 <li><strong>Value Copy parameter variations</strong> skip categories they do not support before reading elements.</li>
 <li><strong>Assistant shortcuts on the Revit ribbon</strong> no longer stop with “Failed to enqueue action command” before the action runs.</li>
 <li><strong>The category picker</strong> in Select by filter, Delete by filter, Checker and Coordination no longer lists subcategories, which never filtered anything. A filter whose categories cannot be found in the model now matches nothing. Before, it matched elements of every category.</li>
 <li><strong>The Agent chat</strong> knows the active Revit document as soon as it starts.</li>
+<li><strong>Cancel in Run checks</strong> in the Checker stops the run and shows “Cancelled.” Before, it opened an error dialog.</li>
 </ul>
 <p><strong>The Agent</strong></p>
 <ul>

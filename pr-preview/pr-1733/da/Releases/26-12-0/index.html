@@ -184,6 +184,7 @@
 <li><strong>Fejlsøgning.</strong> Agenten kan svare på, hvorfor noget mislykkedes i Assistant, Revit, AutoCAD, Navisworks eller Tekla Structures, og læser logfilerne for at finde ud af det. Før den læser en logfil, der kan indeholde private oplysninger, spørger den dig hver gang.</li>
 <li><strong>C#-scripts</strong>, der ikke kan kompileres, giver Agenten de API-oplysninger, den skal bruge for at rette dem. Før et script køres, kontrollerer Agenten, at det stadig gælder det samme program og dokument.</li>
 <li><strong>Opstartslogfiler</strong> for Revit og Navisworks ligger i <code dir="auto">%LOCALAPPDATA%\Assistant\log</code> sammen med Assistants øvrige logfiler. Hvis Agent-panelet ikke kan indlæses, oplyser det, hvilken fil det drejer sig om.</li>
+<li><strong>Ventende scripts.</strong> Et script fra Agenten venter, mens Revit, AutoCAD, Navisworks eller Tekla Structures har en dialog åben eller er optaget. Linjen over chattens indtastningsfelt viser nu, hvad det venter på, for eksempel »Waiting for Revit · 0:12« og navnet på den åbne dialog. Stop trækker et script tilbage, som ikke er startet, så det ikke længere køres, når dialogen lukkes.</li>
 </ul>
 <p><strong>Installation</strong></p>
 <ul>
@@ -198,6 +199,7 @@
 <li><strong>Detaljerne for en extension</strong> viser værtsversionerne med den nyeste først.</li>
 <li><strong>Python-opgaver</strong> bruger modulerne i den valgte motor.</li>
 <li><strong>Publiceringsguiden</strong> henter oplysninger om bidragydere og standardværdier fra Git og viser, hvad du kan gøre, når AI eller Git fejler.</li>
+<li><strong>Online browser-providere</strong> kan holde den samme forbindelse åben, så længe vælgeren er åben, ved at implementere <code dir="auto">IOnlineBrowserSession</code>.</li>
 </ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="rettet">Rettet</h2><a class="sl-anchor-link" href="#rettet"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Sektion kaldt “Rettet”</span></a></div>
 <p><strong>Assistant</strong></p>
@@ -207,18 +209,16 @@
 <li><strong>Banneret for prøveperioden</strong> forsvinder, når organisationen har en licens, og kalder ikke længere en udløbet prøveperiode aktiv.</li>
 <li><strong>Credits left</strong> viser den rigtige procent, efter at forbruget er nulstillet.</li>
 <li><strong>Get extension project metadata</strong> og <strong>Run extension project</strong> virker i projekter, der deler pakkereferencer via <code dir="auto">Directory.Build.props</code>.</li>
-</ul>
-<!-- CONDITIONAL #1736 start -->
-<ul>
 <li><strong>Stifelter</strong> i opgaveeditorer holder en lang sti på én linje og ruller sidelæns. Før viste en lang sti i et Solibri Autorun-trin ét tegn pr. linje. Stifelterne for Solibri får heller ikke længere en rød ramme, når stien er tom eller forkert. Beskeden under feltet bliver stående.</li>
+<li><strong>En langsom første opstart efter en opdatering</strong> giver ikke længere fejl 503. Hvis den lokale tjeneste slet ikke starter, siger Assistant det med det samme.</li>
 </ul>
-<!-- CONDITIONAL #1736 end -->
 <p><strong>Revit</strong></p>
 <ul>
 <li><strong>Parametervariationer i Value Copy</strong> springer kategorier over, som de ikke understøtter, før elementer læses.</li>
 <li><strong>Assistant-genveje på Revit-båndet</strong> stopper ikke længere med »Failed to enqueue action command«, før handlingen kører.</li>
 <li><strong>Kategorivælgeren</strong> i Select by filter, Delete by filter, Checker og Coordination viser ikke længere underkategorier, som aldrig filtrerede noget. Et filter, hvis kategorier ikke findes i modellen, rammer nu ingenting. Før ramte det elementer i alle kategorier.</li>
 <li><strong>Agent-chatten</strong> kender det aktive Revit-dokument, så snart den starter.</li>
+<li><strong>Cancel i Run checks</strong> i Checker stopper kørslen og viser »Cancelled.« Før kom der en fejldialog frem.</li>
 </ul>
 <p><strong>Agenten</strong></p>
 <ul>
