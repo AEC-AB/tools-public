@@ -110,10 +110,10 @@
 <div class="sl-heading-wrapper level-h2"><h2 id="feilrapporter-og-bruksdata">Feilrapporter og bruksdata</h2><a class="sl-anchor-link" href="#feilrapporter-og-bruksdata"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Feilrapporter og bruksdata”</span></a></div>
 <p>Assistant kan sende to typer informasjon til oss:</p>
 <ul>
-<li><strong>Feilrapporter</strong>: anonyme detaljer om feil, slik at vi kan rette problemer. Av til brukeren slår dem på.</li>
-<li><strong>Bruksdata</strong>: anonym informasjon om hvilke funksjoner folk bruker, slik at vi kan forbedre Assistant. Av til brukeren slår dem på.</li>
+<li><strong>Feilrapporter</strong>: detaljer om feil, slik at vi kan rette problemer. Av til brukeren slår dem på.</li>
+<li><strong>Bruksdata</strong>: informasjon om hvilke funksjoner folk bruker, slik at vi kan forbedre Assistant. Av til brukeren slår dem på.</li>
 </ul>
-<p>Assistant legger ikke til bruker-ID, e-postadresse eller navn. Feildetaljer kan inneholde filbaner fra datamaskinen din. Les <a href="https://www.aec.se/gdpr/">personvernerklæringen</a> om hvordan dataene behandles.</p>
+<p>Assistant legger ikke til bruker-ID, e-postadresse eller navn. Les <a href="https://www.aec.se/gdpr/">personvernerklæringen</a> om hvordan dataene behandles.</p>
 <p>Første gang brukeren åpner en Assistant-app, for eksempel Assistant, Assistant Installer eller Checker, spør den hva som kan sendes. Svaret gjelder alle Assistant-appene til brukeren. Ingenting sendes før brukeren har svart. Brukeren kan endre svaret senere under Options i Assistant Installer. Endringer gjelder fra neste gang Assistant eller designprogrammet starter.</p>
 <p>For å bestemme for hele organisasjonen, sett én eller begge av disse DWORD-verdiene i <code dir="auto">SOFTWARE\Policies\Assistant</code>:</p>
 <table>
@@ -148,13 +148,13 @@
 <li>“Could not reach the Assistant service (403, license not valid)”</li>
 <li>“The Revit connection stopped responding”</li>
 </ul>
-<p>Hver rapport inneholder Assistant-versjonen, appen og versjonen av den (for eksempel Revit 2027), og Windows-versjonen og -språket.</p>
+<p>Hver rapport inneholder Assistant-versjonen og appens versjon (for eksempel Revit 2027).</p>
 <p><strong>Bruksdata</strong>: antall og tider, for eksempel:</p>
 <ul>
 <li>hvor mange chatmeldinger og kjøringer, hvor lang tid en kjøring tok, og hvordan godkjenninger ble besvart</li>
 <li>hvilke oppgavetyper og utvidelser som kjørte, og om de lyktes</li>
 <li>AI-tokens brukt per leverandør, oppstartstider, og når appøkter startet og sluttet</li>
 </ul>
-<p><strong>Sendes aldri</strong>: navnet ditt, e-postadressen din, navnet på datamaskinen, chattekst eller innholdet i modeller og dokumenter. Hver kjøring av en app får en tilfeldig ID som ikke er knyttet til deg. En feilmelding kan noen ganger inneholde en filbane.</p>
+<p><strong>Sendes aldri</strong>: navnet ditt, e-postadressen din, navnet på datamaskinen, IP-adressen, chattekst eller innholdet i modeller og dokumenter. Brukernavnet ditt fjernes fra filbaner. Hver kjøring av en app får en ny tilfeldig ID, så kjøringer kan ikke kobles sammen.</p>
 <p><strong>Sendes alltid, uansett hva du velger</strong>: det Assistant trenger for å virke, som pålogging, lisenssjekk, oppdateringssjekk og utvidelseskatalogen. Assistant-tjenesten logger disse forespørslene med kontoen din.</p>
 </div><footer class="sl-flex astro-ddtxxk7k"><div class="meta sl-flex astro-ddtxxk7k"></div><div class="pagination-links print:hidden astro-b5raizh3" dir="ltr"><a href="/tools-public/pr-preview/pr-1890/nb/Assistant/Agent/Design-apps/" rel="prev" class="astro-b5raizh3"><svg aria-hidden="true" class="astro-b5raizh3 astro-hkc32dio" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span class="astro-b5raizh3">Forrige<br class="astro-b5raizh3"><span class="link-title astro-b5raizh3">Agenten i Revit, AutoCAD, Navisworks og Tekla</span></span></a><a href="/tools-public/pr-preview/pr-1890/nb/Assistant/Agent/Get-started/" rel="next" class="astro-b5raizh3"><svg aria-hidden="true" class="astro-b5raizh3 astro-hkc32dio" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span class="astro-b5raizh3">Neste<br class="astro-b5raizh3"><span class="link-title astro-b5raizh3">Kom i gang med Agenten</span></span></a></div></footer><p class="copyright astro-jo6i4kqk">© 2026 AEC. All rights reserved.</p></div></div></main></div></div></div></div></body></html>
